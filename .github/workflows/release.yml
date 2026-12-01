@@ -151,7 +151,7 @@ jobs:
             echo
             if [ -n "$anterior" ]; then
               git log --no-merges --pretty=format:'- %s (%h)' "${anterior}..${GITHUB_REF_NAME}" \
-                | grep -v '^- Versión ' || echo "- Sin cambios registrados"
+                | grep -v '^- Versión ' || echo "- Mejoras internas y de mantenimiento"
             else
               git log --no-merges --pretty=format:'- %s (%h)' "${GITHUB_REF_NAME}" \
                 | grep -v '^- Versión ' || echo "- Primera versión"
